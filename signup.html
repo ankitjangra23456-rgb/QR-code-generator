@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body background="img/8292.jpg">
+<div class="container">
+    <h2>Sign Up</h2>
+    <form onsubmit="return signupValidation()">
+        <div class="form-group">
+            <label for="firstname">First Name</label>
+            <input type="text" id="firstname" name="firstname">
+        </div>
+        <div class="form-group">
+            <label for="lastname">Last Name</label>
+            <input type="text" id="lastname" name="lastname">
+        </div>
+        <div class="form-group">
+            <label for="email">Email-ID</label>
+            <input type="text" id="email" name="email">
+        </div>
+        <div class="form-group">
+            <label for="pwd">Password</label>
+            <input type="password" id="pwd" name="pwd">
+        </div>
+        <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone">
+        </div>
+        <div class="form-group checkbox">
+            <input type="checkbox" id="agree" name="agree">
+            <label for="agree">I agree to the terms and conditions</label>
+        </div>
+        <button type="submit" class="btn">Sign Up</button>
+        <div id="welcomeUser"></div>
+        <div class="signup-link">
+            <p>Already have an account? <a href="login.html">Login</a></p>
+        </div>
+    </form>
+</div>
+<script src="script2.js"></script>
+</body>
+</html>
